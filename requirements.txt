@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+twilio
+anthropic
+chromadb
+sentence-transformers
+pypdf
+python-docx
+beautifulsoup4
+requests
+youtube-transcript-api
+pandas
+openpyxl
+python-dotenv
+fastapi 
+uvicorn 
+twilio 
+python-multipart 
+chromadb 
+sentence-transformers 
+torch --index-url https://download.pytorch.org/whl/cp

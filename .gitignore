@@ -1,0 +1,6 @@
+.env
+chroma_db/
+leads.json
+__pycache__/
+venv/
+*.pyc
